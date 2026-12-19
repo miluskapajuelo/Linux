@@ -46,6 +46,7 @@
 
 ## 4. Processes, disk and memory
 ### ps aux | head
+* ps process status, a: all, u: user interface, x: all processes including without a controlling terminal
 * check processes : ps aux
 * pipeline send output  : | 
 * and show first 10: head
@@ -67,6 +68,31 @@
 ### Admin
 * sudo apt update: admin rights
 
+### Practice
+1. Create a folder called week1 and go into it.
+2. Create three files inside it: one.txt, two.txt, three.txt.
+3. Put a different sentence in each one. Make sure only one of them contains the word linux.
+4. Find out which file contains linux, without opening each one by hand.
+5. Count how many processes are running on the machine.
+6. Show how much free space is on the disk.
+7. Show how much memory is available.
+8. Copy one.txt to backup.txt, then rename it to one-backup.txt.
+9. Find every .txt file in your home folder.
+10. Delete one-backup.txt and confirm it's gone.
+
+### solution
+1. cd ~ && mkdir week1 && cd week1
+2. touch one.txt two.txt three.txt
+3. echo "linux is the base of servers" > one.txt
+4. echo "networking is next" > two.txt
+5. echo "processes have a PID" > three.txt
+6. grep -l "linux" *.txt
+7. ps aux | wc -l
+8. df -h
+9. free -h
+10. cp one.txt backup.txt && mv backup.txt one-backup.txt
+11. find ~ -name "*.txt"
+12. rm one-backup.txt && ls
 
 
 * exit
