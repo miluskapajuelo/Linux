@@ -94,6 +94,10 @@
 11. find ~ -name "*.txt"
 12. rm one-backup.txt && ls
 
+# Lecture Book
+- commands: date, uptime, df, exit
+
+
 
 * exit
 * multipass stop lab
