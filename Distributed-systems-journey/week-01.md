@@ -57,7 +57,7 @@
 * COMMAND: The program that's running   
 
 * show how many processes you have: ps aux | wc -l
-* find a specific one: ps aux | grep systemd 
+* find a specific files: ps aux | grep systemd 
 * top (live view) load average, number of tasks, CPU and memory totals
     * M: sort by memory  P: sort by CPU, q to quit
 
